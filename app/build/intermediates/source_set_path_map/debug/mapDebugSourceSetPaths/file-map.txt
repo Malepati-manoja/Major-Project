@@ -1,0 +1,46 @@
+com.example.nammakelsa.app-play-services-basement-18.3.0-0 C:\Users\Madhuri\.gradle\caches\8.13\transforms\017dad90376ca5916654809e4c3a9b9c\transformed\play-services-basement-18.3.0\res
+com.example.nammakelsa.app-lifecycle-runtime-release-1 C:\Users\Madhuri\.gradle\caches\8.13\transforms\01bbc664d5a6b7e13e00c437dece3f84\transformed\lifecycle-runtime-release\res
+com.example.nammakelsa.app-constraintlayout-2.1.4-2 C:\Users\Madhuri\.gradle\caches\8.13\transforms\05d2d8f304f37d4dad8eec52655a39bf\transformed\constraintlayout-2.1.4\res
+com.example.nammakelsa.app-material-1.12.0-3 C:\Users\Madhuri\.gradle\caches\8.13\transforms\1329c89568140d771af339ee4740fc12\transformed\material-1.12.0\res
+com.example.nammakelsa.app-appcompat-resources-1.7.0-4 C:\Users\Madhuri\.gradle\caches\8.13\transforms\1881c69fa6e27c002ec9b937e643f2a9\transformed\appcompat-resources-1.7.0\res
+com.example.nammakelsa.app-viewpager2-1.0.0-5 C:\Users\Madhuri\.gradle\caches\8.13\transforms\195b5bd96fe7e692d00e3c58bd8b2464\transformed\viewpager2-1.0.0\res
+com.example.nammakelsa.app-startup-runtime-1.1.1-6 C:\Users\Madhuri\.gradle\caches\8.13\transforms\20bdfc6f92584b02762407f196b6332f\transformed\startup-runtime-1.1.1\res
+com.example.nammakelsa.app-savedstate-1.2.1-7 C:\Users\Madhuri\.gradle\caches\8.13\transforms\2377a419ecd75e41ee08fc8dcea36df5\transformed\savedstate-1.2.1\res
+com.example.nammakelsa.app-emoji2-views-helper-1.3.0-8 C:\Users\Madhuri\.gradle\caches\8.13\transforms\2491693d9c363aa8a0bfe7c831ddd291\transformed\emoji2-views-helper-1.3.0\res
+com.example.nammakelsa.app-recyclerview-1.1.0-9 C:\Users\Madhuri\.gradle\caches\8.13\transforms\289173917c0618b5827516d4a1d799f0\transformed\recyclerview-1.1.0\res
+com.example.nammakelsa.app-coordinatorlayout-1.1.0-10 C:\Users\Madhuri\.gradle\caches\8.13\transforms\2ef1291e54d76db38c696fbfb34c452e\transformed\coordinatorlayout-1.1.0\res
+com.example.nammakelsa.app-annotation-experimental-1.4.0-11 C:\Users\Madhuri\.gradle\caches\8.13\transforms\4764105fa0900443e9ff342cc1dff08d\transformed\annotation-experimental-1.4.0\res
+com.example.nammakelsa.app-play-services-base-18.1.0-12 C:\Users\Madhuri\.gradle\caches\8.13\transforms\543d4d11d444bc28486cbe418de6e097\transformed\play-services-base-18.1.0\res
+com.example.nammakelsa.app-core-1.13.1-13 C:\Users\Madhuri\.gradle\caches\8.13\transforms\5d72f6f1caf38b7547d9956ca968e998\transformed\core-1.13.1\res
+com.example.nammakelsa.app-cardview-1.0.0-14 C:\Users\Madhuri\.gradle\caches\8.13\transforms\5e1e7505100721fde3c7e4f606f9aa96\transformed\cardview-1.0.0\res
+com.example.nammakelsa.app-appcompat-1.7.0-15 C:\Users\Madhuri\.gradle\caches\8.13\transforms\6ca0272ec45d6a4ca2b032b11c5fab47\transformed\appcompat-1.7.0\res
+com.example.nammakelsa.app-lifecycle-livedata-core-ktx-2.8.4-16 C:\Users\Madhuri\.gradle\caches\8.13\transforms\6f4e1b8fc2bc3fe5962b408bdd374ae6\transformed\lifecycle-livedata-core-ktx-2.8.4\res
+com.example.nammakelsa.app-lifecycle-livedata-2.8.4-17 C:\Users\Madhuri\.gradle\caches\8.13\transforms\7508327636d7ce8754f57befc8ad1a2a\transformed\lifecycle-livedata-2.8.4\res
+com.example.nammakelsa.app-emoji2-1.3.0-18 C:\Users\Madhuri\.gradle\caches\8.13\transforms\8dffe0618ef720511dae3d717e232097\transformed\emoji2-1.3.0\res
+com.example.nammakelsa.app-lifecycle-viewmodel-savedstate-2.8.4-19 C:\Users\Madhuri\.gradle\caches\8.13\transforms\9714136825707e3d62128b67ba10fd06\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.example.nammakelsa.app-firebase-common-21.0.0-20 C:\Users\Madhuri\.gradle\caches\8.13\transforms\9a4b05074747ffd66ce2dd41bf3b97ae\transformed\firebase-common-21.0.0\res
+com.example.nammakelsa.app-fragment-1.5.4-21 C:\Users\Madhuri\.gradle\caches\8.13\transforms\a41df46315e1ab3ac4122a053f9b9aad\transformed\fragment-1.5.4\res
+com.example.nammakelsa.app-lifecycle-viewmodel-release-22 C:\Users\Madhuri\.gradle\caches\8.13\transforms\abcb258c04b700d61dfd022a1cfb7e55\transformed\lifecycle-viewmodel-release\res
+com.example.nammakelsa.app-credentials-1.2.0-rc01-23 C:\Users\Madhuri\.gradle\caches\8.13\transforms\b3a44aeda0a87f9f6f476b402e9d52a1\transformed\credentials-1.2.0-rc01\res
+com.example.nammakelsa.app-lifecycle-process-2.8.4-24 C:\Users\Madhuri\.gradle\caches\8.13\transforms\be0cc03bda423e1acef031f9a14765bd\transformed\lifecycle-process-2.8.4\res
+com.example.nammakelsa.app-profileinstaller-1.3.1-25 C:\Users\Madhuri\.gradle\caches\8.13\transforms\c52c3ebdcea600075f4d0147afcd7b46\transformed\profileinstaller-1.3.1\res
+com.example.nammakelsa.app-lifecycle-livedata-ktx-2.8.4-26 C:\Users\Madhuri\.gradle\caches\8.13\transforms\c7c66ba73958203af25a90aea30d91c0\transformed\lifecycle-livedata-ktx-2.8.4\res
+com.example.nammakelsa.app-credentials-play-services-auth-1.2.0-rc01-27 C:\Users\Madhuri\.gradle\caches\8.13\transforms\ca718b7b74ccf4f01c1b56e4dc5f829a\transformed\credentials-play-services-auth-1.2.0-rc01\res
+com.example.nammakelsa.app-drawerlayout-1.1.1-28 C:\Users\Madhuri\.gradle\caches\8.13\transforms\ce280d20352b1a83fcbe22018d76f0be\transformed\drawerlayout-1.1.1\res
+com.example.nammakelsa.app-play-services-auth-20.7.0-29 C:\Users\Madhuri\.gradle\caches\8.13\transforms\d857ee4cec4b6bd44023f8f1556a1454\transformed\play-services-auth-20.7.0\res
+com.example.nammakelsa.app-browser-1.4.0-30 C:\Users\Madhuri\.gradle\caches\8.13\transforms\dc180a755c11a31d43cc7d5f527844af\transformed\browser-1.4.0\res
+com.example.nammakelsa.app-activity-1.8.0-31 C:\Users\Madhuri\.gradle\caches\8.13\transforms\dc49811b7c2711997578e3c2a77b8c09\transformed\activity-1.8.0\res
+com.example.nammakelsa.app-glide-4.16.0-32 C:\Users\Madhuri\.gradle\caches\8.13\transforms\e6e015281778915c487ad4f3aa946175\transformed\glide-4.16.0\res
+com.example.nammakelsa.app-lifecycle-viewmodel-ktx-2.8.4-33 C:\Users\Madhuri\.gradle\caches\8.13\transforms\e7190772d18d8a3521097ba33a9cfa0b\transformed\lifecycle-viewmodel-ktx-2.8.4\res
+com.example.nammakelsa.app-core-ktx-1.13.1-34 C:\Users\Madhuri\.gradle\caches\8.13\transforms\f3b801e0bd8c906b928015ada96e3e26\transformed\core-ktx-1.13.1\res
+com.example.nammakelsa.app-lifecycle-livedata-core-2.8.4-35 C:\Users\Madhuri\.gradle\caches\8.13\transforms\fad01f1f4cdab77e234fde3d8aa88ee7\transformed\lifecycle-livedata-core-2.8.4\res
+com.example.nammakelsa.app-transition-1.5.0-36 C:\Users\Madhuri\.gradle\caches\8.13\transforms\fc47b888c25d34de2b064875ba5752a9\transformed\transition-1.5.0\res
+com.example.nammakelsa.app-core-runtime-2.2.0-37 C:\Users\Madhuri\.gradle\caches\8.13\transforms\fd5717a0b5f80d3dcb804febdb1b8907\transformed\core-runtime-2.2.0\res
+com.example.nammakelsa.app-pngs-38 C:\Users\Madhuri\Desktop\Empty File\app\build\generated\res\pngs\debug
+com.example.nammakelsa.app-resValues-39 C:\Users\Madhuri\Desktop\Empty File\app\build\generated\res\resValues\debug
+com.example.nammakelsa.app-updated_navigation_xml-40 C:\Users\Madhuri\Desktop\Empty File\app\build\generated\updated_navigation_xml\debug
+com.example.nammakelsa.app-packageDebugResources-41 C:\Users\Madhuri\Desktop\Empty File\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.nammakelsa.app-packageDebugResources-42 C:\Users\Madhuri\Desktop\Empty File\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.nammakelsa.app-debug-43 C:\Users\Madhuri\Desktop\Empty File\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.nammakelsa.app-debug-44 C:\Users\Madhuri\Desktop\Empty File\app\src\debug\res
+com.example.nammakelsa.app-main-45 C:\Users\Madhuri\Desktop\Empty File\app\src\main\res

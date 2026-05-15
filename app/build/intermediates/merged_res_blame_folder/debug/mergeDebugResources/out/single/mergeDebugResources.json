@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\drawable_card_background.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\drawable\\card_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_worker_reg_step3.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_worker_reg_step3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_worker_reg_step2.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_worker_reg_step2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_item_worker.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\item_worker.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_user_type.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_user_type.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_worker_reg_step4.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_worker_reg_step4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\drawable_chip_background.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\drawable\\chip_background.xml"
+    },
+    {
+        "merged": "com.example.nammakelsa.app-debug-42:/layout_activity_user_type.xml.flat",
+        "source": "com.example.nammakelsa.app-main-44:/layout/activity_user_type.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_register_worker.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_register_worker.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_worker_detail.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_worker_detail.xml"
+    },
+    {
+        "merged": "com.example.nammakelsa.app-debug-42:/layout_activity_splash.xml.flat",
+        "source": "com.example.nammakelsa.app-main-44:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_worker_reg_step1.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_worker_reg_step1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-debug-42:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Madhuri\\.gradle\\daemon\\8.13\\com.example.nammakelsa.app-main-44:\\layout\\activity_login.xml"
+    }
+]

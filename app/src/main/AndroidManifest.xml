@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <application
+        android:name=".NammaKelsaApp"
+        android:allowBackup="true"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@android:drawable/sym_def_app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NammaKelsa"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.auth.LoginActivity" android:exported="false" />
+        <activity android:name=".ui.auth.UserTypeActivity" android:exported="false" />
+        <activity android:name=".ui.worker.WorkerRegStep1Activity" android:exported="false" />
+        <activity android:name=".ui.worker.WorkerRegStep2Activity" android:exported="false" />
+        <activity android:name=".ui.worker.WorkerRegStep3Activity" android:exported="false" />
+        <activity android:name=".ui.worker.WorkerRegStep4Activity" android:exported="false" />
+
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".WorkerDetailActivity" android:exported="false" />
+        <activity android:name=".RegisterWorkerActivity" android:label="Register" android:exported="false" />
+
+    </application>
+
+</manifest>
